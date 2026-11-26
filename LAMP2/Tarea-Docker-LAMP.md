@@ -211,7 +211,7 @@ Sirve para que web y adminer arranquen después de db. Ojo, que solo espera a qu
 
 ### El entrypoint y /docker-entrypoint-initdb.d/
 
-Esto es lo que más me ha costado. La imagen de MariaDB, al arrancar, ejecuta un script que se llama docker-entrypoint.sh (se ve en la columna COMMAND del docker compose ps). Lo que hace es:
+Lo que hace es:
 
 1. Mirar si /var/lib/mysql está vacío.
 2. Si está vacío es el primer arranque, así que prepara MariaDB y crea el root, la base de datos y el usuario con las variables del .env.
